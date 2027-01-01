@@ -1,89 +1,93 @@
-# `0rionlabs`
+ <div align="center">
 
-### C Developer · Linux Enthusiast · Systems Programming
+<img src="assets/profile-banner.svg" width="100%" alt="0rionlabs — Systems Programming">
 
-Building software from the ground up. Interested in low-level programming, memory management, operating systems, and understanding how things work beneath the surface.
+<br>
+
+![C](https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=A8FF60)
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FFD43B)
+![NixOS](https://img.shields.io/badge/NixOS-111111?style=for-the-badge&logo=nixos&logoColor=A8FF60)
+![Systems](https://img.shields.io/badge/SYSTEMS_PROGRAMMING-111111?style=for-the-badge&logoColor=A8FF60)
+
+</div>
+
+---
+
+## `01 / PROFILE`
+
+I'm interested in how software works beneath the surface — from memory and processes to the interfaces exposed by the Linux kernel.
+
+Currently building my foundations in **C**, **Linux**, and **systems programming** through hands-on experiments, debugging, and real projects.
 
 ```c
 #include <stdio.h>
 
 int main(void)
 {
-    puts("Learn deeply. Build carefully. Understand everything.");
+    puts("Understand the machine. Then build for it.");
     return 0;
 }
 ```
 
----
+## `02 / TOOLCHAIN`
 
-### `$ whoami`
+| AREA | TOOLS & TECHNOLOGIES |
+|:--|:--|
+| **Languages** | C · Bash · Python |
+| **Systems** | Linux · NixOS · POSIX |
+| **Compiler & Debugging** | GCC · GDB · Make |
+| **Workflow** | Git · Neovim · VSCodium |
+| **Desktop** | Sway · Wayland · Alacritty |
 
-- Focused on **C programming** and systems development.
-- Exploring **Linux internals** and Unix-like environments.
-- Interested in memory management, pointers, processes, and system calls.
-- Prefer understanding the underlying mechanisms over relying on abstractions.
-- Learning through experimentation, debugging, and building real projects.
-
-### `$ tech --stack`
-
-**Languages**
+<div align="left">
 
 ![C](https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=A8FF60)
+![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=FFD43B)
+![NixOS](https://img.shields.io/badge/NixOS-111111?style=flat-square&logo=nixos&logoColor=A8FF60)
+![GCC](https://img.shields.io/badge/GCC-111111?style=flat-square&logo=gnu&logoColor=A8FF60)
+![GDB](https://img.shields.io/badge/GDB-111111?style=flat-square&logo=gnu&logoColor=FFD43B)
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=FFD43B)
 ![Bash](https://img.shields.io/badge/Bash-111111?style=flat-square&logo=gnubash&logoColor=A8FF60)
 ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=FFD43B)
 
-**Systems & Tools**
+</div>
 
-![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=FFD43B)
-![NixOS](https://img.shields.io/badge/NixOS-111111?style=flat-square&logo=nixos&logoColor=7EBAE4)
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=FFD43B)
-![GCC](https://img.shields.io/badge/GCC-111111?style=flat-square&logo=gnu&logoColor=A8FF60)
-![GDB](https://img.shields.io/badge/GDB-111111?style=flat-square&logo=gnu&logoColor=A8FF60)
-![Make](https://img.shields.io/badge/Make-111111?style=flat-square&logo=gnu&logoColor=FFD43B)
+## `03 / CURRENT INVESTIGATIONS`
 
-**Development Environment**
+- **Memory:** Stack, heap, allocation, pointers, and memory layout.
+- **C internals:** Compilation, linking, data structures, and undefined behavior.
+- **Linux:** Processes, file descriptors, system calls, and POSIX interfaces.
+- **Debugging:** Tracing program behavior with GDB and command-line tools.
+- **Build systems:** Makefiles and reproducible development environments.
 
-![Neovim](https://img.shields.io/badge/Neovim-111111?style=flat-square&logo=neovim&logoColor=A8FF60)
-![Sway](https://img.shields.io/badge/Sway-111111?style=flat-square&logo=wayland&logoColor=FFD43B)
-![VSCodium](https://img.shields.io/badge/VSCodium-111111?style=flat-square&logo=vscodium&logoColor=A8FF60)
+## `04 / GITHUB ACTIVITY`
 
----
+<div align="center">
 
-### `$ currently_exploring`
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=0rionlabs&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A8FF60&text_color=C9D1D9&icon_color=FFD43B&ring_color=A8FF60" alt="GitHub statistics">
 
-- Memory allocation and memory layout.
-- Pointers, data structures, and algorithms in C.
-- Processes, threads, and inter-process communication.
-- Linux system calls and POSIX interfaces.
-- Debugging with GDB and inspecting programs with system tools.
-- Compilation, linking, build systems, and Makefiles.
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0rionlabs&layout=compact&hide_border=true&bg_color=0D1117&title_color=A8FF60&text_color=C9D1D9" alt="Most used languages">
 
----
+</div>
 
-### `$ projects`
+## `05 / PRINCIPLES`
 
-A selection of projects focused on learning, experimentation, and systems development.
+> Don't stop at making it work. Understand why it works.
 
-| Project | Description | Technologies |
-|---|---|---|
-| `your-project` | Add a short description of a real project | C · Linux |
-| `your-project` | Add a short description of a real project | C · Make |
-| `your-project` | Add a short description of a real project | Bash · Linux |
+- Read the documentation.
+- Inspect the behavior.
+- Debug before guessing.
+- Prefer fundamentals over shortcuts.
+- Build small things, learn from what breaks, and iterate.
 
 ---
 
-### `$ philosophy`
+<div align="center">
 
-> Don't just learn how to use a tool. Understand how it works.
+**`0rionlabs`**
 
-I value readable code, solid fundamentals, reproducible environments, and learning by building.
+`C / LINUX / SYSTEMS`
 
----
+<sub>BLACK // GREEN // YELLOW — built with curiosity.</sub>
 
-### `$ connect`
-
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=A8FF60)](https://github.com/0rionlabs)
-
----
-
-<sub><strong>0rionlabs</strong> · Built with curiosity, C, and Linux.</sub>e
+</div>
