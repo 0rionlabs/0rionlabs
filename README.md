@@ -102,7 +102,7 @@ int main(void)
 {
     const char *principle = "Understand the machine. Then build for it.";
 
-    printf("%s\n", principle);
+    printf("%s\\n", principle);
     return 0;
 }
 ```
@@ -132,12 +132,12 @@ I value:
 ## 06 / CONNECT
 
 ```text
-$ git remote -v
-origin  https://github.com/0rionlabs/0rionlabs.git (profile)
+$ id
+developer: 0rionlabs
+interests: C | Linux | systems | open source
 ```
 
 - GitHub: [@0rionlabs](https://github.com/0rionlabs)
-- Interested in: C programming, Linux, systems, and open-source learning.
 
 ---
 
