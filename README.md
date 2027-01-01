@@ -1,93 +1,54 @@
- <div align="center">
+## `01 / TECH STACK`
 
-<img src="assets/profile-banner.svg" width="100%" alt="0rionlabs — Systems Programming">
+![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=A8FF60)
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=A8FF60)
+![NixOS](https://img.shields.io/badge/NixOS-0D1117?style=for-the-badge&logo=nixos&logoColor=FFD43B)
+![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=A8FF60)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=FFD43B)
+![GCC](https://img.shields.io/badge/GCC-0D1117?style=for-the-badge&logo=gnu&logoColor=A8FF60)
+![GDB](https://img.shields.io/badge/GDB-0D1117?style=for-the-badge&logo=gnu&logoColor=FFD43B)
 
-<br>
+---
 
-![C](https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=A8FF60)
-![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FFD43B)
-![NixOS](https://img.shields.io/badge/NixOS-111111?style=for-the-badge&logo=nixos&logoColor=A8FF60)
-![Systems](https://img.shields.io/badge/SYSTEMS_PROGRAMMING-111111?style=for-the-badge&logoColor=A8FF60)
+## `02 / GITHUB STATISTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=0rionlabs&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A8FF60&text_color=C9D1D9&icon_color=FFD43B&ring_color=A8FF60&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0rionlabs&layout=compact&hide_border=true&bg_color=0D1117&title_color=A8FF60&text_color=C9D1D9" />
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=0rionlabs&hide_border=true&background=0D1117&ring=A8FF60&fire=FFD43B&currStreakLabel=A8FF60&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
 </div>
 
 ---
 
-## `01 / PROFILE`
-
-I'm interested in how software works beneath the surface — from memory and processes to the interfaces exposed by the Linux kernel.
-
-Currently building my foundations in **C**, **Linux**, and **systems programming** through hands-on experiments, debugging, and real projects.
-
-```c
-#include <stdio.h>
-
-int main(void)
-{
-    puts("Understand the machine. Then build for it.");
-    return 0;
-}
-```
-
-## `02 / TOOLCHAIN`
-
-| AREA | TOOLS & TECHNOLOGIES |
-|:--|:--|
-| **Languages** | C · Bash · Python |
-| **Systems** | Linux · NixOS · POSIX |
-| **Compiler & Debugging** | GCC · GDB · Make |
-| **Workflow** | Git · Neovim · VSCodium |
-| **Desktop** | Sway · Wayland · Alacritty |
-
-<div align="left">
-
-![C](https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=A8FF60)
-![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=FFD43B)
-![NixOS](https://img.shields.io/badge/NixOS-111111?style=flat-square&logo=nixos&logoColor=A8FF60)
-![GCC](https://img.shields.io/badge/GCC-111111?style=flat-square&logo=gnu&logoColor=A8FF60)
-![GDB](https://img.shields.io/badge/GDB-111111?style=flat-square&logo=gnu&logoColor=FFD43B)
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=FFD43B)
-![Bash](https://img.shields.io/badge/Bash-111111?style=flat-square&logo=gnubash&logoColor=A8FF60)
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=FFD43B)
-
-</div>
-
-## `03 / CURRENT INVESTIGATIONS`
-
-- **Memory:** Stack, heap, allocation, pointers, and memory layout.
-- **C internals:** Compilation, linking, data structures, and undefined behavior.
-- **Linux:** Processes, file descriptors, system calls, and POSIX interfaces.
-- **Debugging:** Tracing program behavior with GDB and command-line tools.
-- **Build systems:** Makefiles and reproducible development environments.
-
-## `04 / GITHUB ACTIVITY`
+## `03 / DEVELOPER QUOTE`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=0rionlabs&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A8FF60&text_color=C9D1D9&icon_color=FFD43B&ring_color=A8FF60" alt="GitHub statistics">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0rionlabs&layout=compact&hide_border=true&bg_color=0D1117&title_color=A8FF60&text_color=C9D1D9" alt="Most used languages">
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 </div>
 
-## `05 / PRINCIPLES`
+---
 
-> Don't stop at making it work. Understand why it works.
+## `04 / TOP CONTRIBUTED REPOSITORIES`
 
-- Read the documentation.
-- Inspect the behavior.
-- Debug before guessing.
-- Prefer fundamentals over shortcuts.
-- Build small things, learn from what breaks, and iterate.
+<div align="center">
+
+![](https://github-contributor-stats.vercel.app/api?username=0rionlabs&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+</div>
 
 ---
 
 <div align="center">
 
-**`0rionlabs`**
+![Profile Views](https://komarev.com/ghpvc/?username=0rionlabs&style=flat-square&color=A8FF60&label=PROFILE+VIEWS)
 
-`C / LINUX / SYSTEMS`
-
-<sub>BLACK // GREEN // YELLOW — built with curiosity.</sub>
+<sub>0rionlabs · C / Linux / Systems Programming</sub>
 
 </div>
