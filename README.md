@@ -4,84 +4,153 @@
 
 <br>
 
-![C](https://img.shields.io/badge/C-101510?style=for-the-badge&logo=c&logoColor=A8FF60)
-![Linux](https://img.shields.io/badge/Linux-101510?style=for-the-badge&logo=linux&logoColor=FFD43B)
-![NixOS](https://img.shields.io/badge/NixOS-101510?style=for-the-badge&logo=nixos&logoColor=A8FF60)
-![Git](https://img.shields.io/badge/Git-101510?style=for-the-badge&logo=git&logoColor=FFD43B)
+![C](https://img.shields.io/badge/C-0B100D?style=for-the-badge&logo=c&logoColor=A8FF60)
+![Linux](https://img.shields.io/badge/Linux-0B100D?style=for-the-badge&logo=linux&logoColor=FFD43B)
+![NixOS](https://img.shields.io/badge/NixOS-0B100D?style=for-the-badge&logo=nixos&logoColor=A8FF60)
+![Git](https://img.shields.io/badge/Git-0B100D?style=for-the-badge&logo=git&logoColor=FFD43B)
 
 </div>
 
 ---
 
-## `01 / ABOUT`
+## 01 / WHOAMI
 
-I'm a software engineering student focused on **C programming, Linux, and systems fundamentals**.
+```text
+$ whoami
+0rionlabs
 
-I enjoy learning how software behaves close to the machine: memory, processes, compilation, and the interfaces provided by the operating system. I learn by building small projects, reading documentation, and debugging what I write.
+$ cat /etc/mission
+Understand how software works beneath the surface.
+```
+
+I'm a software engineering student interested in **C, Linux, and low-level software**.
+
+I like exploring what happens behind the code: how memory is organized, how programs are compiled and executed, and how an operating system exposes its functionality. My approach is simple: learn the fundamentals, build small experiments, and understand the behavior instead of blindly copying solutions.
+
+## 02 / CURRENT FOCUS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[01] C PROGRAMMING**
+
+- Pointers and memory
+- Stack and heap
+- Data structures
+- Compilation and linking
+
+</td>
+<td width="50%" valign="top">
+
+**[02] LINUX SYSTEMS**
+
+- Processes and signals
+- File descriptors
+- POSIX interfaces
+- Shell and command-line tools
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[03] DEBUGGING**
+
+- GCC toolchain
+- GDB
+- Makefiles
+- Understanding runtime behavior
+
+</td>
+<td width="50%" valign="top">
+
+**[04] ENVIRONMENT**
+
+- NixOS
+- Git and GitHub
+- Sway / Wayland
+- Neovim and terminal workflows
+
+</td>
+</tr>
+</table>
+
+## 03 / TOOLCHAIN
+
+<div align="center">
+
+![C](https://img.shields.io/badge/C-0B100D?style=for-the-badge&logo=c&logoColor=A8FF60)
+![Python](https://img.shields.io/badge/Python-0B100D?style=for-the-badge&logo=python&logoColor=FFD43B)
+![Bash](https://img.shields.io/badge/Bash-0B100D?style=for-the-badge&logo=gnubash&logoColor=A8FF60)
+![Linux](https://img.shields.io/badge/Linux-0B100D?style=for-the-badge&logo=linux&logoColor=FFD43B)
+![NixOS](https://img.shields.io/badge/NixOS-0B100D?style=for-the-badge&logo=nixos&logoColor=A8FF60)
+![GCC](https://img.shields.io/badge/GCC-0B100D?style=for-the-badge&logo=gnu&logoColor=A8FF60)
+![GDB](https://img.shields.io/badge/GDB-0B100D?style=for-the-badge&logo=gnu&logoColor=FFD43B)
+![Make](https://img.shields.io/badge/Make-0B100D?style=for-the-badge&logo=gnu&logoColor=A8FF60)
+![Git](https://img.shields.io/badge/Git-0B100D?style=for-the-badge&logo=git&logoColor=FFD43B)
+![Neovim](https://img.shields.io/badge/Neovim-0B100D?style=for-the-badge&logo=neovim&logoColor=A8FF60)
+
+</div>
+
+## 04 / BUILD • DEBUG • UNDERSTAND
 
 ```c
 #include <stdio.h>
 
 int main(void)
 {
-    puts("Understand how it works. Build it yourself.");
+    const char *principle = "Understand the machine. Then build for it.";
+
+    printf("%s\n", principle);
     return 0;
 }
 ```
 
-## `02 / CURRENT FOCUS`
+I value:
 
-- **C:** pointers, data structures, memory allocation, and debugging.
-- **Computer systems:** memory layout, compilation, linking, and processes.
-- **Linux / POSIX:** shell tools, file descriptors, and system calls.
-- **Tooling:** GCC, GDB, Make, Git, and reproducible development environments.
+- Understanding before abstraction.
+- Documentation before assumptions.
+- Debugging with evidence.
+- Small, focused projects that teach real concepts.
+- Code that is readable, maintainable, and explainable.
 
-## `03 / TOOLBOX`
-
-<div align="center">
-
-![C](https://img.shields.io/badge/C-101510?style=flat-square&logo=c&logoColor=A8FF60)
-![Python](https://img.shields.io/badge/Python-101510?style=flat-square&logo=python&logoColor=FFD43B)
-![Bash](https://img.shields.io/badge/Bash-101510?style=flat-square&logo=gnubash&logoColor=A8FF60)
-![Linux](https://img.shields.io/badge/Linux-101510?style=flat-square&logo=linux&logoColor=FFD43B)
-![NixOS](https://img.shields.io/badge/NixOS-101510?style=flat-square&logo=nixos&logoColor=A8FF60)
-![GCC](https://img.shields.io/badge/GCC-101510?style=flat-square&logo=gnu&logoColor=A8FF60)
-![GDB](https://img.shields.io/badge/GDB-101510?style=flat-square&logo=gnu&logoColor=FFD43B)
-![Make](https://img.shields.io/badge/Make-101510?style=flat-square&logo=gnu&logoColor=A8FF60)
-![Git](https://img.shields.io/badge/Git-101510?style=flat-square&logo=git&logoColor=FFD43B)
-![Neovim](https://img.shields.io/badge/Neovim-101510?style=flat-square&logo=neovim&logoColor=A8FF60)
-
-</div>
-
-## `04 / GITHUB ACTIVITY`
+## 05 / GITHUB METRICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=0rionlabs&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A8FF60&text_color=C9D1D9&icon_color=FFD43B&include_all_commits=true" alt="GitHub stats">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=0rionlabs&show_icons=true&hide_border=true&bg_color=0B100D&title_color=A8FF60&text_color=C7D2C8&icon_color=FFD43B&ring_color=A8FF60&include_all_commits=true" alt="GitHub statistics">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0rionlabs&layout=compact&hide_border=true&bg_color=0D1117&title_color=A8FF60&text_color=C9D1D9" alt="Most used languages">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0rionlabs&layout=compact&hide_border=true&bg_color=0B100D&title_color=A8FF60&text_color=C7D2C8" alt="Most used languages">
 
 <br>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=0rionlabs&hide_border=true&background=0D1117&ring=A8FF60&fire=FFD43B&currStreakLabel=A8FF60&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak">
+<img width="70%" src="https://streak-stats.demolab.com/?user=0rionlabs&hide_border=true&background=0B100D&ring=A8FF60&fire=FFD43B&currStreakLabel=A8FF60&sideLabels=C7D2C8&dates=829487&currStreakNum=E7F1E8&sideNums=E7F1E8" alt="Contribution streak">
 
 </div>
 
-## `05 / WHAT I VALUE`
+## 06 / CONNECT
 
-> Don't just make it work. Understand why it works.
+```text
+$ git remote -v
+origin  https://github.com/0rionlabs/0rionlabs.git (profile)
+```
 
-- Fundamentals before shortcuts.
-- Clear code and useful documentation.
-- Debugging based on evidence, not guesses.
-- Consistent learning through practical projects.
+- GitHub: [@0rionlabs](https://github.com/0rionlabs)
+- Interested in: C programming, Linux, systems, and open-source learning.
 
 ---
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Follow-0rionlabs-101510?style=for-the-badge&logo=github&logoColor=A8FF60)](https://github.com/0rionlabs)
+<img src="https://komarev.com/ghpvc/?username=0rionlabs&style=flat-square&color=A8FF60&label=PROFILE+VIEWS" alt="Profile views">
 
-<sub>BLACK / GREEN / YELLOW · C / LINUX / SYSTEMS</sub>
+<br><br>
+
+<sub><b>0rionlabs</b> · BLACK / GREEN / YELLOW</sub>
+
+<br>
+
+<sub>BUILD / DEBUG / UNDERSTAND</sub>
 
 </div>
